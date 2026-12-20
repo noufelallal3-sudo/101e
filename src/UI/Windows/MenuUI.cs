@@ -55,7 +55,7 @@ public class MenuUI : MonoBehaviour
             {
                 _windowStyle = new GUIStyle(GUI.skin.window)
                 {
-                    padding = new RectOffset(14, 14, 14, 14),
+                    padding = UIHelpers.Offset(14, 14, 14, 14),
                     contentOffset = Vector2.zero
                 };
             }
