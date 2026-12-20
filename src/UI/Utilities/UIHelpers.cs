@@ -9,4 +9,10 @@ public static class UIHelpers
     {
         NeonTheme.Apply();
     }
+
+    // IL2CPP interop's RectOffset has no (left, right, top, bottom) constructor, so set the fields via an initializer
+    public static RectOffset Offset(int left, int right, int top, int bottom)
+    {
+        return new RectOffset { left = left, right = right, top = top, bottom = bottom };
+    }
 }

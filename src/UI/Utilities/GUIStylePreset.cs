@@ -111,7 +111,7 @@ public static class GUIStylePreset
 
                 _flatButtonTex = RoundedHover();
                 style.hover.background = _flatButtonTex;
-                style.border = new RectOffset(9, 9, 9, 9);
+                style.border = UIHelpers.Offset(9, 9, 9, 9);
 
                 _flatButton = style;
             }
@@ -143,9 +143,9 @@ public static class GUIStylePreset
                     fontSize = 15,
                     fontStyle = FontStyle.Bold,
                     alignment = TextAnchor.MiddleLeft,
-                    padding = new RectOffset(12, 8, 0, 0),
-                    margin = new RectOffset(0, 0, 2, 2),
-                    border = new RectOffset(9, 9, 9, 9)
+                    padding = UIHelpers.Offset(12, 8, 0, 0),
+                    margin = UIHelpers.Offset(0, 0, 2, 2),
+                    border = UIHelpers.Offset(9, 9, 9, 9)
                 };
 
                 _tabButton.normal.background = null;
@@ -168,7 +168,7 @@ public static class GUIStylePreset
             if (_tabButtonActive == null)
             {
                 _tabButtonActive = new GUIStyle(TabButton);
-                _tabButtonActive.border = new RectOffset(12, 12, 12, 12);
+                _tabButtonActive.border = UIHelpers.Offset(12, 12, 12, 12);
                 _tabButtonActive.normal.background = NeonTheme.TabActive;
                 _tabButtonActive.hover.background = NeonTheme.TabActive;
                 _tabButtonActive.active.background = NeonTheme.TabActive;
@@ -270,8 +270,8 @@ public static class GUIStylePreset
                     fontSize = 12,
                     fontStyle = FontStyle.Bold,
                     alignment = TextAnchor.MiddleCenter,
-                    border = new RectOffset(10, 10, 10, 10),
-                    padding = new RectOffset(10, 10, 2, 2)
+                    border = UIHelpers.Offset(10, 10, 10, 10),
+                    padding = UIHelpers.Offset(10, 10, 2, 2)
                 };
                 _chip.normal.background = NeonTheme.Chip;
             }

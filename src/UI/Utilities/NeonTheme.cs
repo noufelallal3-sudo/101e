@@ -263,9 +263,9 @@ public static class NeonTheme
         ClearStates(window);
         window.normal.background = WindowTex;
         window.onNormal.background = WindowTex;
-        window.border = new RectOffset(25, 25, 25, 25);
-        window.padding = new RectOffset(14, 14, 36, 14);
-        window.overflow = new RectOffset(0, 0, 0, 0);
+        window.border = UIHelpers.Offset(25, 25, 25, 25);
+        window.padding = UIHelpers.Offset(14, 14, 36, 14);
+        window.overflow = UIHelpers.Offset(0, 0, 0, 0);
         window.contentOffset = new Vector2(0f, -22f);
         window.alignment = TextAnchor.UpperCenter;
         window.fontSize = 14;
@@ -277,8 +277,8 @@ public static class NeonTheme
         var box = _skin.box;
         ClearStates(box);
         box.normal.background = PanelTex;
-        box.border = new RectOffset(10, 10, 10, 10);
-        box.padding = new RectOffset(10, 10, 8, 8);
+        box.border = UIHelpers.Offset(10, 10, 10, 10);
+        box.padding = UIHelpers.Offset(10, 10, 8, 8);
         box.normal.textColor = TextNormal;
 
         // Buttons
@@ -290,8 +290,8 @@ public static class NeonTheme
         button.onNormal.background = BtnNormal;
         button.onHover.background = BtnHover;
         button.onActive.background = BtnActive;
-        button.border = new RectOffset(9, 9, 9, 9);
-        button.padding = new RectOffset(12, 12, 5, 5);
+        button.border = UIHelpers.Offset(9, 9, 9, 9);
+        button.padding = UIHelpers.Offset(12, 12, 5, 5);
         button.fontSize = 14;
         button.alignment = TextAnchor.MiddleCenter;
         button.normal.textColor = TextNormal;
@@ -312,10 +312,10 @@ public static class NeonTheme
         toggle.onHover.background = SwitchOnHover;
         toggle.onActive.background = SwitchOnHover;
         toggle.onFocused.background = SwitchOn;
-        toggle.border = new RectOffset(47, 2, 11, 12);
-        toggle.padding = new RectOffset(56, 0, 0, 0);
-        toggle.overflow = new RectOffset(0, 0, 0, 0);
-        toggle.margin = new RectOffset(4, 4, 3, 3);
+        toggle.border = UIHelpers.Offset(47, 2, 11, 12);
+        toggle.padding = UIHelpers.Offset(56, 0, 0, 0);
+        toggle.overflow = UIHelpers.Offset(0, 0, 0, 0);
+        toggle.margin = UIHelpers.Offset(4, 4, 3, 3);
         toggle.fixedHeight = 24f;
         toggle.alignment = TextAnchor.MiddleLeft;
         toggle.fontSize = 14;
@@ -334,39 +334,39 @@ public static class NeonTheme
         slider.normal.background = SliderTrack;
         slider.hover.background = SliderTrack;
         slider.active.background = SliderTrack;
-        slider.border = new RectOffset(5, 5, 5, 5);
+        slider.border = UIHelpers.Offset(5, 5, 5, 5);
         slider.fixedHeight = 8f;
-        slider.margin = new RectOffset(4, 4, 8, 8);
-        slider.padding = new RectOffset(0, 0, 0, 0);
+        slider.margin = UIHelpers.Offset(4, 4, 8, 8);
+        slider.padding = UIHelpers.Offset(0, 0, 0, 0);
 
         var thumb = _skin.horizontalSliderThumb;
         ClearStates(thumb);
         thumb.normal.background = SliderThumb;
         thumb.hover.background = SliderThumbHover;
         thumb.active.background = SliderThumbHover;
-        thumb.border = new RectOffset(0, 0, 0, 0);
+        thumb.border = UIHelpers.Offset(0, 0, 0, 0);
         thumb.fixedWidth = 20f;
         thumb.fixedHeight = 0f;
-        thumb.overflow = new RectOffset(0, 0, 6, 6);
-        thumb.padding = new RectOffset(0, 0, 0, 0);
+        thumb.overflow = UIHelpers.Offset(0, 0, 6, 6);
+        thumb.padding = UIHelpers.Offset(0, 0, 0, 0);
 
         // Vertical scrollbar
         var vbar = _skin.verticalScrollbar;
         ClearStates(vbar);
         vbar.normal.background = ScrollTrack;
-        vbar.border = new RectOffset(6, 6, 6, 6);
+        vbar.border = UIHelpers.Offset(6, 6, 6, 6);
         vbar.fixedWidth = 8f;
-        vbar.margin = new RectOffset(2, 0, 0, 0);
+        vbar.margin = UIHelpers.Offset(2, 0, 0, 0);
 
         var vthumb = _skin.verticalScrollbarThumb;
         ClearStates(vthumb);
         vthumb.normal.background = ScrollThumb;
         vthumb.hover.background = ScrollThumb;
         vthumb.active.background = ScrollThumb;
-        vthumb.border = new RectOffset(6, 6, 6, 6);
+        vthumb.border = UIHelpers.Offset(6, 6, 6, 6);
         vthumb.fixedWidth = 8f;
-        vthumb.overflow = new RectOffset(0, 0, 0, 0);
-        vthumb.padding = new RectOffset(0, 0, 0, 0);
+        vthumb.overflow = UIHelpers.Offset(0, 0, 0, 0);
+        vthumb.padding = UIHelpers.Offset(0, 0, 0, 0);
 
         // Text fields
         foreach (var field in new[] { _skin.textField, _skin.textArea })
@@ -376,8 +376,8 @@ public static class NeonTheme
             field.hover.background = FieldNormal;
             field.focused.background = FieldFocus;
             field.active.background = FieldFocus;
-            field.border = new RectOffset(9, 9, 9, 9);
-            field.padding = new RectOffset(8, 8, 5, 5);
+            field.border = UIHelpers.Offset(9, 9, 9, 9);
+            field.padding = UIHelpers.Offset(8, 8, 5, 5);
             field.fontSize = 14;
             field.normal.textColor = TextNormal;
             field.hover.textColor = TextNormal;
